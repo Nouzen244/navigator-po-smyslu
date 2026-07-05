@@ -1,0 +1,4 @@
+Модель,Precision@3,MRR
+mpnet-base-v2,0.92,0.653
+MiniLM-L12-v2,0.88,0.613
+distiluse-v2 (бонус),0.84,0.573
